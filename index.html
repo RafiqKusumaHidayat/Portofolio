@@ -21,18 +21,28 @@
         </div>
     </div>
 
-    <!-- NAVIGATION MENU - 3 DOT MENU -->
+    <!-- NAVIGATION -->
     <nav class="navbar">
+        <div class="nav-shell">
+            <a class="brand" href="#home" aria-label="Rafiq Kusuma Hidayat home">Rafiq<span>.</span></a>
+            <div class="desktop-nav">
+                <a href="#home" class="nav-link active" data-section="home">Beranda</a>
+                <a href="#about" class="nav-link" data-section="about">Tentang</a>
+                <a href="#portfolio" class="nav-link" data-section="portfolio">Proyek</a>
+                <a href="#contact" class="nav-link" data-section="contact">Kontak</a>
+            </div>
+            <span class="nav-language">ID <span aria-hidden="true">⌄</span></span>
+        </div>
         <button class="hamburger-menu" id="hamburgerMenu" aria-label="Menu">
             <span></span>
             <span></span>
             <span></span>
         </button>
         <div class="mobile-menu" id="mobileMenu">
-            <a href="#home" class="mobile-nav-link" data-section="home">Home</a>
-            <a href="#about" class="mobile-nav-link" data-section="about">About Me</a>
-            <a href="#portfolio" class="mobile-nav-link" data-section="portfolio">Portfolio</a>
-            <a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a>
+            <a href="#home" class="mobile-nav-link" data-section="home">Beranda</a>
+            <a href="#about" class="mobile-nav-link" data-section="about">Tentang</a>
+            <a href="#portfolio" class="mobile-nav-link" data-section="portfolio">Proyek</a>
+            <a href="#contact" class="mobile-nav-link" data-section="contact">Kontak</a>
         </div>
     </nav>
 
@@ -43,23 +53,25 @@
         <section id="home" class="section home-section">
             <div class="home-content">
                 <div class="home-text">
-                    <h1 class="title">Hi, I'm Rafiq Kusuma Hidayat</h1>
-                    <p class="subtitle">Web Developer</p>
+                    <p class="hero-eyebrow">HAI, SAYA</p>
+                    <p class="subtitle">Web &amp; Software Developer</p>
+                    <h1 class="title hero-name">RAFIQ KUSUMA<br><span class="hero-accent">HIDAYAT</span></h1>
                     <p class="description">
-                        A passionate web developer with a strong focus on building responsive, scalable, and user-friendly websites. Skilled in both front-end and back-end development, with hands-on experience in creating modern web applications using the latest technologies. Adept at transforming ideas into functional and visually appealing digital experiences, while ensuring performance, accessibility, and clean code structure.
+                        Saya membangun website responsif dan aplikasi digital yang berfokus pada tampilan, performa, dan pengalaman pengguna.
                     </p>
                     <p class="passion">
-                        Experienced in integrating APIs, managing databases, and optimizing web performance to deliver seamless user experiences. Continuously learning and adapting to new tools and frameworks, with a strong commitment to writing efficient, maintainable, and high-quality code.
+                        Terbiasa mengintegrasikan API dan basis data, serta terus mempelajari teknologi baru untuk menghadirkan solusi yang mudah digunakan.
                     </p>
                     <div class="cta-buttons">
-                        <button class="btn btn-primary" onclick="scrollToSection('contact')">Contact Me</button>
-                        <button class="btn btn-secondary" onclick="scrollToSection('portfolio')">View Projects</button>
+                        <button class="btn btn-primary" onclick="scrollToSection('portfolio')">Lihat Proyek <span aria-hidden="true">↘</span></button>
+                        <button class="btn btn-secondary" onclick="scrollToSection('contact')">Kontak Saya</button>
                     </div>
                 </div>
                 <div class="home-visual">
                     <div class="animated-visual">
-                        <img src="asset/animasi.jpeg" alt="Animation" class="animation-image" onerror="this.style.display='none'">
+                        <img src="asset/rafiq-portfolio.png" alt="Rafiq Kusuma Hidayat sedang bekerja dengan laptop" class="animation-image">
                         <div class="visual-glow"></div>
+                        <div class="hero-lottie" id="heroLottie" aria-hidden="true"></div>
                     </div>
                 </div>
             </div>
@@ -68,25 +80,24 @@
         <!-- ABOUT SECTION -->
         <section id="about" class="section about-section">
             <div class="about-content">
-                <h2 class="section-title">About Me</h2>
+                <h2 class="section-title">Tentang <span>Saya</span></h2>
                 <div class="about-container">
                     <div class="about-image">
-                        <img id="profileImage" src="asset/tampan.jpeg" alt="Rafiq Kusuma Hidayat" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22400%22%3E%3Crect fill=%22%230066cc%22 width=%22300%22 height=%22400%22 rx=%2215%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 font-size=%2220%22 fill=%22%23fff%22 text-anchor=%22middle%22 dominant-baseline=%22middle%22%3EProfile Photo%3C/text%3E%3C/svg%3E'">
+                        <img id="profileImage" src="asset/rafiq-portfolio.png" alt="Rafiq Kusuma Hidayat sedang bekerja dengan laptop">
                     </div>
                     <div class="about-text">
                         <h3>Saya adalah mahasiswa Teknologi Rekayasa Informatika</h3>
                         <p>
                             Saya adalah mahasiswa Teknologi Rekayasa Informatika Industri di Politeknik Manufaktur Bandung yang memiliki ketertarikan mendalam pada pengembangan website dan Internet of Things (IoT) sebagai fondasi utama dalam menciptakan solusi digital yang inovatif dan berdampak. Bagi saya, teknologi bukan sekadar alat, melainkan sarana untuk menghadirkan perubahan nyata di tengah perkembangan industri yang semakin dinamis. Saya terus mengasah kemampuan dalam membangun aplikasi yang tidak hanya fungsional, tetapi juga memiliki tampilan yang modern, interaktif, dan berorientasi pada pengalaman pengguna. Dengan semangat belajar yang tinggi, saya selalu terbuka terhadap perkembangan teknologi terbaru serta berkomitmen untuk mengintegrasikan kreativitas dan logika dalam setiap proyek yang saya kerjakan. Saya percaya bahwa dengan memanfaatkan teknologi secara tepat, kita dapat menciptakan inovasi yang mampu menjawab tantangan masa kini sekaligus membuka peluang di masa depan.
                         </p>
-                        <p style="margin-top: 20px; font-style: italic; color: #9d4edd;">
-                            "Leveraging AI as a professional tool, not a replacement."
-                        </p>
                         <div class="skills-section">
-                            <h4>Skills & Expertise</h4>
+                            <h4>Core Skills</h4>
                             <div class="skills-grid">
                                 <span class="skill-badge">HTML</span>
                                 <span class="skill-badge">CSS</span>
                                 <span class="skill-badge">JavaScript</span>
+                                <span class="skill-badge">Python</span>
+                                <span class="skill-badge">SQL</span>
                                 <span class="skill-badge">IoT</span>
                                 <span class="skill-badge">Database</span>
                             </div>
@@ -99,12 +110,13 @@
         <!-- PORTFOLIO SECTION -->
         <section id="portfolio" class="section portfolio-section">
             <div class="portfolio-content">
-                <h2 class="section-title">Portfolio</h2>
-                <p class="section-subtitle">Explore my recent projects and certifications</p>
+                <p class="section-kicker">✦ PORTOFOLIO</p>
+                <h2 class="section-title">Proyek <span>Terpilih</span></h2>
+                <p class="section-subtitle">Beberapa karya dan sertifikat pilihan saya.</p>
                 
                 <div class="portfolio-tabs">
-                    <button class="tab-btn active" data-tab="projects">Projects</button>
-                    <button class="tab-btn" data-tab="certificates">Certificates</button>
+                    <button class="tab-btn active" data-tab="projects">Proyek</button>
+                    <button class="tab-btn" data-tab="certificates">Sertifikat</button>
                 </div>
 
                 <!-- PROJECTS TAB -->
@@ -210,6 +222,126 @@
                             </div>
                         </div>
 
+                        <div class="portfolio-card">
+                            <div class="card-image">
+                                <img src="projek/Projek_Kandang_Sapi.jpg" alt="Dashboard PanganGuard untuk prediksi harga pangan">
+                            </div>
+                            <div class="card-content">
+                                <h3>PanganGuard</h3>
+                                <p>Dashboard prediksi harga pangan dan rekomendasi waktu pembelian.</p>
+                                <div class="card-tech">
+                                    <span>Python</span>
+                                    <span>Machine Learning</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-card carousel-card">
+                            <div class="card-image carousel-container">
+                                <div class="carousel">
+                                    <div class="carousel-item active">
+                                        <img src="projek/Projek_Kandang_Sapi2.jpg" alt="Prototipe kandang sapi pintar berbasis IoT">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="projek/Projek_Kandang_Sapi3.jpg" alt="Dokumentasi pembuatan prototipe kandang sapi pintar">
+                                    </div>
+                                </div>
+                                <button class="carousel-prev" onclick="changeSlide(this, -1)" aria-label="Foto sebelumnya">❮</button>
+                                <button class="carousel-next" onclick="changeSlide(this, 1)" aria-label="Foto berikutnya">❯</button>
+                                <div class="carousel-dots">
+                                    <span class="dot active" onclick="goToSlide(this.parentElement.parentElement, 0)"></span>
+                                    <span class="dot" onclick="goToSlide(this.parentElement.parentElement, 1)"></span>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <h3>Smart Kandang Sapi</h3>
+                                <p>Prototipe kandang ternak dengan pemantauan dan otomasi berbasis IoT.</p>
+                                <div class="card-tech">
+                                    <span>IoT</span>
+                                    <span>Sensor</span>
+                                    <span>Otomasi</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-card carousel-card">
+                            <div class="card-image carousel-container">
+                                <div class="carousel">
+                                    <div class="carousel-item active">
+                                        <img src="projek/face%20age.jpg" alt="Antarmuka proyek deteksi wajah dan klasifikasi usia">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="projek/face%20age.2.jpg" alt="Tampilan pengujian deteksi wajah dan kelompok usia">
+                                    </div>
+                                </div>
+                                <button class="carousel-prev" onclick="changeSlide(this, -1)" aria-label="Foto sebelumnya">❮</button>
+                                <button class="carousel-next" onclick="changeSlide(this, 1)" aria-label="Foto berikutnya">❯</button>
+                                <div class="carousel-dots">
+                                    <span class="dot active" onclick="goToSlide(this.parentElement.parentElement, 0)"></span>
+                                    <span class="dot" onclick="goToSlide(this.parentElement.parentElement, 1)"></span>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <h3>Deteksi Wajah &amp; Usia</h3>
+                                <p>Aplikasi computer vision untuk mendeteksi wajah dan memperkirakan kelompok usia.</p>
+                                <div class="card-tech">
+                                    <span>Python</span>
+                                    <span>Computer Vision</span>
+                                    <span>YOLO</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-card carousel-card">
+                            <div class="card-image carousel-container">
+                                <div class="carousel">
+                                    <div class="carousel-item active">
+                                        <img src="projek/network.jpg" alt="Dokumentasi konfigurasi jaringan yang telah disamarkan">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="projek/network2.jpg" alt="Perangkat dan instalasi jaringan">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="projek/network3.jpg" alt="Dokumentasi pemasangan perangkat jaringan">
+                                    </div>
+                                    <div class="carousel-item">
+                                        <img src="projek/network4.jpg" alt="Perangkat router untuk proyek jaringan">
+                                    </div>
+                                </div>
+                                <button class="carousel-prev" onclick="changeSlide(this, -1)" aria-label="Foto sebelumnya">❮</button>
+                                <button class="carousel-next" onclick="changeSlide(this, 1)" aria-label="Foto berikutnya">❯</button>
+                                <div class="carousel-dots">
+                                    <span class="dot active" onclick="goToSlide(this.parentElement.parentElement, 0)"></span>
+                                    <span class="dot" onclick="goToSlide(this.parentElement.parentElement, 1)"></span>
+                                    <span class="dot" onclick="goToSlide(this.parentElement.parentElement, 2)"></span>
+                                    <span class="dot" onclick="goToSlide(this.parentElement.parentElement, 3)"></span>
+                                </div>
+                            </div>
+                            <div class="card-content">
+                                <h3>Jaringan &amp; Infrastruktur</h3>
+                                <p>Dokumentasi perangkat, instalasi, dan konfigurasi jaringan.</p>
+                                <div class="card-tech">
+                                    <span>Jaringan</span>
+                                    <span>Router</span>
+                                    <span>Infrastruktur</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-card">
+                            <div class="card-image">
+                                <img src="projek/smart%20kos.jpg" alt="Tampilan platform pencarian tempat tinggal KostPintar">
+                            </div>
+                            <div class="card-content">
+                                <h3>KostPintar</h3>
+                                <p>Antarmuka pencarian tempat tinggal dengan pilihan lokasi dan tipe hunian.</p>
+                                <div class="card-tech">
+                                    <span>Web Development</span>
+                                    <span>UI/UX</span>
+                                </div>
+                            </div>
+                        </div>
+
                     </div>
                 </div>
 
@@ -218,7 +350,7 @@
                     <div class="portfolio-grid">
                         <div class="portfolio-card">
                             <div class="card-image">
-                                <img src="asset/Sertif DIMA.jpg" alt="Sertif DIMA" style="width: 100%; height: 250px; object-fit: cover; border-radius: 5px;">
+                                <img src="asset/Sertif DIMA.jpg" alt="Sertif DIMA">
                             </div>
                             <div class="card-content">
                                 <h3>Sertifikat DIMA</h3>
@@ -231,7 +363,7 @@
 
                         <div class="portfolio-card">
                             <div class="card-image">
-                                <img src="asset/SERTIF MP3 PESERTA.jpg" alt="Sertif MP3" style="width: 100%; height: 250px; object-fit: cover; border-radius: 5px;">
+                                <img src="asset/SERTIF MP3 PESERTA.jpg" alt="Sertif MP3">
                             </div>
                             <div class="card-content">
                                 <h3>Sertifikat MP3 Peserta</h3>
@@ -244,7 +376,7 @@
 
                         <div class="portfolio-card">
                             <div class="card-image">
-                                <img src="asset/sertif SQL.jpg" alt="Sertif SQL" style="width: 100%; height: 250px; object-fit: cover; border-radius: 5px;">
+                                <img src="asset/sertif SQL.jpg" alt="Sertif SQL">
                             </div>
                             <div class="card-content">
                                 <h3>Sertifikat SQL</h3>
@@ -257,7 +389,7 @@
 
                         <div class="portfolio-card">
                             <div class="card-image">
-                                <img src="asset/Sertif Ujikom.jpeg" alt="Sertif Ujikom" style="width: 100%; height: 250px; object-fit: cover; border-radius: 5px;">
+                                <img src="asset/Sertif Ujikom.jpeg" alt="Sertif Ujikom">
                             </div>
                             <div class="card-content">
                                 <h3>Sertifikat Ujikom</h3>
@@ -270,13 +402,52 @@
 
                         <div class="portfolio-card">
                             <div class="card-image">
-                                <img src="asset/SertifPMPO (1).jpeg" alt="Sertif PMPO" style="width: 100%; height: 250px; object-fit: cover; border-radius: 5px;">
+                                <img src="asset/SertifPMPO (1).jpeg" alt="Sertif PMPO">
                             </div>
                             <div class="card-content">
                                 <h3>Sertifikat PMPO</h3>
                                 <p>Masa Pembekalan Perkuliahan</p>
                                 <div class="card-tech">
                                     <span>2024</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-card">
+                            <div class="card-image">
+                                <img src="Sertifikat/Bisa%20AI.png" alt="Sertifikat BISA AI Machine Learning for Beginner">
+                            </div>
+                            <div class="card-content">
+                                <h3>Sertifikat BISA AI</h3>
+                                <p>Machine Learning For Beginner</p>
+                                <div class="card-tech">
+                                    <span>2026</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-card">
+                            <div class="card-image">
+                                <img src="Sertifikat/eduwork.jpeg" alt="Sertifikat bootcamp full stack web programming Eduwork">
+                            </div>
+                            <div class="card-content">
+                                <h3>Bootcamp Full Stack Web</h3>
+                                <p>Eduwork Bootcamp Batch 8 — Fundamental Program</p>
+                                <div class="card-tech">
+                                    <span>2026</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-card">
+                            <div class="card-image">
+                                <img src="Sertifikat/sertif%20itase.jpeg" alt="Sertifikat juara ketiga ITASE Fest 7.0">
+                            </div>
+                            <div class="card-content">
+                                <h3>ITASE Fest 7.0</h3>
+                                <p>Juara Ketiga — Pengembangan Bisnis TIK</p>
+                                <div class="card-tech">
+                                    <span>2026</span>
                                 </div>
                             </div>
                         </div>
@@ -288,8 +459,8 @@
         <!-- CONTACT SECTION -->
         <section id="contact" class="section contact-section">
             <div class="contact-content">
-                <h2 class="section-title">Get In Touch</h2>
-                <p class="section-subtitle">Let's connect and create something amazing together</p>
+                <h2 class="section-title">Mari <span>Terhubung</span></h2>
+                <p class="section-subtitle">Mari berkolaborasi dan membangun sesuatu yang bermanfaat.</p>
                 
                 <div class="contact-container">
                     <div class="contact-info">
@@ -344,6 +515,12 @@
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="script.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/vanta@0.5.24/dist/vanta.net.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/rough-notation/0.5.1/rough-notation.iife.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.12.2/lottie.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+    <script defer src="script.js"></script>
 </body>
 </html>

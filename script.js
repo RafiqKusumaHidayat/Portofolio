@@ -11,8 +11,8 @@ document.addEventListener('DOMContentLoaded', function() {
     initNavigation();
     initHamburgerMenu();
     initPortfolioTabs();
-    initSmoothScroll();
     initScrollSpyNavigation();
+    initVisualEffects();
 });
 
 /* ============================================
@@ -67,7 +67,7 @@ function initHamburgerMenu() {
             
             if (targetElement) {
                 // Smooth scroll to section
-                targetElement.scrollIntoView({ behavior: 'smooth' });
+                scrollToTarget(targetElement);
             }
         });
     });
@@ -98,7 +98,7 @@ function initNavigation() {
             
             if (targetElement) {
                 // Smooth scroll to section
-                targetElement.scrollIntoView({ behavior: 'smooth' });
+                scrollToTarget(targetElement);
             }
         });
     });
@@ -176,7 +176,88 @@ function initPortfolioTabs() {
 function scrollToSection(sectionId) {
     const section = document.getElementById(sectionId);
     if (section) {
-        section.scrollIntoView({ behavior: 'smooth' });
+        scrollToTarget(section);
+    }
+}
+
+function scrollToTarget(element) {
+    if (window.portfolioLenis) {
+        window.portfolioLenis.scrollTo(element, { offset: -74 });
+        return;
+    }
+
+    element.scrollIntoView({ behavior: 'smooth' });
+}
+
+function initVisualEffects() {
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    if (window.Lenis && !prefersReducedMotion) {
+        window.portfolioLenis = new Lenis({ duration: 1.1, smoothWheel: true });
+        const animateScroll = time => {
+            window.portfolioLenis.raf(time);
+            requestAnimationFrame(animateScroll);
+        };
+        requestAnimationFrame(animateScroll);
+    }
+
+    if (window.VANTA && window.VANTA.NET && !prefersReducedMotion && window.innerWidth > 768) {
+        window.portfolioVanta = window.VANTA.NET({
+            el: '#home',
+            mouseControls: true,
+            touchControls: false,
+            gyroControls: false,
+            color: 0x27c8b7,
+            backgroundColor: 0x17191c,
+            points: 8,
+            maxDistance: 18,
+            spacing: 20,
+            showDots: false
+        });
+    }
+
+    const lottieContainer = document.getElementById('heroLottie');
+    if (window.lottie && lottieContainer && !prefersReducedMotion) {
+        window.lottie.loadAnimation({
+            container: lottieContainer,
+            renderer: 'svg',
+            loop: true,
+            autoplay: true,
+            path: 'asset/portfolio-accent.json'
+        });
+    }
+
+    if (window.gsap && !prefersReducedMotion) {
+        window.gsap.fromTo('.home-text > *',
+            { opacity: 0, y: 22 },
+            { opacity: 1, y: 0, duration: 0.7, stagger: 0.08, ease: 'power2.out', clearProps: 'all' }
+        );
+    }
+
+    if (window.RoughNotation && !prefersReducedMotion) {
+        const accent = document.querySelector('.hero-accent');
+        if (accent) {
+            const annotation = window.RoughNotation.annotate(accent, {
+                type: 'underline',
+                color: '#27c8b7',
+                strokeWidth: 2,
+                padding: 4,
+                animationDuration: 700
+            });
+            annotation.show();
+        }
+    }
+
+    if (!prefersReducedMotion) {
+        import('https://cdn.jsdelivr.net/npm/motion@12.23.12/+esm')
+            .then(({ animate, inView }) => {
+                inView('.portfolio-card, .technology-card', element => {
+                    animate(element, { opacity: [0, 1], y: [18, 0] }, { duration: 0.55 });
+                });
+            })
+            .catch(error => {
+                console.warn('Motion enhancement could not be loaded:', error);
+            });
     }
 }
 
@@ -367,7 +448,6 @@ if ('IntersectionObserver' in window) {
 }
 
 // Add passive event listeners for better performance
-window.addEventListener('scroll', initScrollSpyNavigation, { passive: true });
 window.addEventListener('resize', debounce(function() {
     console.log('Window resized');
 }, 250), { passive: true });
